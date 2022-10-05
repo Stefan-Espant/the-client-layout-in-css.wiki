@@ -26,3 +26,5 @@ Dat doormiddel van `grid-area` het mogelijk was om een functie te geven aan een 
 
 
 ## Testen
+Tijdens het testen kwam ik erachter dat er tussen de modules geen `gap` was toegepast en totaal niet ademden.<br>
+Dit heb ik daarna toegepast op alle opdrachten.
