@@ -1,4 +1,4 @@
-> 3 oktober 2022
+> Maandag 3 oktober 2022
 
 ## Analyseren
 Vooraf heb ik goed naar het hoorcollege geluisterd en aantekeningen gemaakt.
