@@ -15,10 +15,10 @@ De eerste variant ontleedde ik het ontwerp tot een breakdownschets.<br> Deze bas
 Halverwege het programmeren ontdekte ik de voordelen van het grid en de eenvoud daarvan.<br>
 Dat doormiddel van `grid-area` het mogelijk was om een functie te geven aan een html element. Tevens het instellen met `grid-template-areas:` was het vrij eenvoudig de elementen uit te smeren over het grid.<br><br>
 
-.html bestand<br>
+.html bestand<br><br>
 ![Schermafbeelding 2022-10-05 om 18 56 58](https://user-images.githubusercontent.com/89298385/194147277-9ccbdbb3-c4e9-4eb1-a661-d0f5f294471c.png)
 <br><br>
-.css bestand<br>
+.css bestand<br><br>
 ![Schermafbeelding 2022-10-05 om 18 58 14](https://user-images.githubusercontent.com/89298385/194147295-6e7897b4-e565-4b3a-a4f2-3f3154f9d03b.png)
 
 
