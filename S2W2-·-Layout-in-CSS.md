@@ -25,44 +25,49 @@ Dat doormiddel van `grid-area` het mogelijk was om een functie te geven aan een 
 ## Integreren
 <img width="400" alt="Schermafbeelding 2022-10-05 om 19 15 43" src="https://user-images.githubusercontent.com/89298385/194246241-a8235fb4-4662-43fe-a4ce-37afe0f9ccf9.png">
 <br>
+De eerste layout was vrij eenvoudig. Omdat ik in het grid de eerste kolom en rij een fractie van 1 gegeven, krijgt die een vierkante verhouding.<br> Tegen deze layout liep ik niet tegen blokkades aan.<br>
 <a href="https://stefan-espant.github.io/the-client-layout-in-css/src/basic/basic-layout-1.html">Basis Layout 1</a>
-<br>
+<br><br>
 <img width="400" alt="Schermafbeelding 2022-10-05 om 19 15 43" src="https://user-images.githubusercontent.com/89298385/194246244-302f0e40-059d-4bd3-ad9c-627704b052d4.png">
 <br>
+De tweede layout was nog makkelijker dan de eerste. <br>Omdat de compositie bestaat uit 1 kolom hoefde ik alleen de vier rijen te defineren.<br>
+
 <a href="https://stefan-espant.github.io/the-client-layout-in-css/src/basic/basic-layout-2.html">Basis Layout 2</a>
-<br>
+<br><br>
 <img width="400" alt="Schermafbeelding 2022-10-05 om 19 16 07" src="https://user-images.githubusercontent.com/89298385/194246249-b5f41edc-4727-461a-a2f1-049778e1970b.png">
 <br>
+De derde layout ging de indeling compleet op zijn kop. De main sectie verscheen boven, <br>met vervolgens de footer daar tussen en onderin mocht ik de header samen met de nav op dezelfde rij neerzetten.<br>
 <a href="https://stefan-espant.github.io/the-client-layout-in-css/src/basic/basic-layout-3.html">Basis Layout 3</a>
-<br>
+<br><br>
 <img width="400" alt="Schermafbeelding 2022-10-05 om 19 16 20" src="https://user-images.githubusercontent.com/89298385/194246250-2615e572-9e60-45ff-b911-e8fc1718f629.png">
 <br>
+
 <a href="https://stefan-espant.github.io/the-client-layout-in-css/src/basic/basic-layout-4.html">Basis Layout 4</a>
-<br>
+<br><br>
 <img width="400" alt="Schermafbeelding 2022-10-05 om 19 16 33" src="https://user-images.githubusercontent.com/89298385/194246253-f919adf8-5f47-48eb-9df2-fdd1ca3d842d.png">
 <br>
 <a href="https://stefan-espant.github.io/the-client-layout-in-css/src/basic/basic-layout-5.html">Basis Layout 5</a>
-<br>
+<br><br>
 <img width="400" alt="Schermafbeelding 2022-10-06 om 09 52 53" src="https://user-images.githubusercontent.com/89298385/194249456-2414f290-f617-4dab-8245-16dd7b6861f4.png">
 <br>
 <a href="https://stefan-espant.github.io/the-client-layout-in-css/src/basic/basic-layout-6.html">Basis Layout 6</a>
-<br>
+<br><br>
 <img width="400" alt="Schermafbeelding 2022-10-05 om 19 22 23" src="https://user-images.githubusercontent.com/89298385/194246255-bed74910-0b4e-49fd-9a14-ea1c7dcaef97.png">
 <br>
 <a href="https://stefan-espant.github.io/the-client-layout-in-css/src/basic/basic-layout-7.html">Basis Layout 7</a>
-<br>
+<br><br>
 <img width="400" alt="Schermafbeelding 2022-10-05 om 19 22 34" src="https://user-images.githubusercontent.com/89298385/194246258-928d80bf-d094-425a-bc06-13d80e8d22b8.png">
 <br>
 <a href="https://stefan-espant.github.io/the-client-layout-in-css/src/basic/basic-layout-8.html">Basis Layout 8</a>
-<br>
+<br><br>
 <img width="400" alt="Schermafbeelding 2022-10-05 om 19 22 48" src="https://user-images.githubusercontent.com/89298385/194246263-476bf11b-dce7-4e3b-b703-be18e41051da.png">
 <br>
 <a href="https://stefan-espant.github.io/the-client-layout-in-css/src/basic/basic-layout-9.html">Basis Layout 9</a>
-<br>
+<br><br>
 <img width="400" alt="Schermafbeelding 2022-10-05 om 19 23 19" src="https://user-images.githubusercontent.com/89298385/194246265-ee553425-e3b1-4c46-9c48-760d5efd908c.png">
 <br>
 <a href="https://stefan-espant.github.io/the-client-layout-in-css/src/basic/advanced-layout-1.html">Advanced Layout 1</a>
-<br>
+<br><br>
 <img width="400" alt="Schermafbeelding 2022-10-05 om 19 23 36" src="https://user-images.githubusercontent.com/89298385/194246266-2791dacd-672c-4279-bbd2-83a7597d2357.png">
 <br>
 <a href="https://stefan-espant.github.io/the-client-layout-in-css/src/basic/advanced-layout-2.html">Advanced Layout 2</a>
