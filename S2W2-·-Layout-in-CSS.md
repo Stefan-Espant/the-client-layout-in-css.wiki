@@ -9,11 +9,10 @@ Allereerst maakte ik op papier de composities na en gaf deze dezelfde kleur. <br
 <img width="400" alt="Schermafbeelding 2022-10-05 om 20 33 56" src="https://user-images.githubusercontent.com/89298385/194136228-6d1ae1ea-87a4-48e6-9702-b2d69d324537.png">
 <br><br>
 De eerste variant ontleedde ik de ontwerpen tot een breakdownschets.<br> Deze baseerde ik op de bestaande opzet en vulde deze in met de door mij bedachte stijlen.<br><br>
-<img width="400" alt="Schermafbeelding 2022-10-05 om 20 35 07" src="https://user-images.githubusercontent.com/89298385/194136612-3827c4c2-8a17-441d-84d1-c6ea162e773a.png">
-<img width="400
-<img width="400" alt="Schermafbeelding 2022-10-07 om 14 57 37" src="https://user-images.githubusercontent.com/89298385/194559336-25e44d0d-ddd4-415e-b987-4464011498d2.png">
-" alt="Schermafbeelding 2022-10-07 om 14 57 24" src="https://user-images.githubusercontent.com/89298385/194559305-df5d2bad-0dfb-410f-bc4f-79e3dca68182.png">
-<img width="400" alt="Schermafbeelding 2022-10-07 om 14 57 30" src="https://user-images.githubusercontent.com/89298385/194559319-2950a06a-6115-4be4-8d9e-9160c5225a3a.png">
+<img width="400" alt="Schermafbeelding 2022-10-05 om 20 35 07" src="https://user-images.githubusercontent.com/89298385/194136612-3827c4c2-8a17-441d-84d1-c6ea162e773a.png"><br>
+<img width="400" alt="Schermafbeelding 2022-10-07 om 14 57 24" src="https://user-images.githubusercontent.com/89298385/194559305-df5d2bad-0dfb-410f-bc4f-79e3dca68182.png"><br>
+<img width="400" alt="Schermafbeelding 2022-10-07 om 14 57 37" src="https://user-images.githubusercontent.com/89298385/194559336-25e44d0d-ddd4-415e-b987-4464011498d2.png"><br>
+<img width="400" alt="Schermafbeelding 2022-10-07 om 14 57 30" src="https://user-images.githubusercontent.com/89298385/194559319-2950a06a-6115-4be4-8d9e-9160c5225a3a.png"><br>
 
 
 ## Bouwen
